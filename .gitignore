@@ -1,0 +1,36 @@
+# ─── Backend ──────────────────────────────────────────────
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/.env
+backend/audio/*.mp3
+backend/cache/*.json
+backend/report.pdf
+backend/response.json
+backend/ip.json.save
+
+# ─── Flutter App ──────────────────────────────────────────
+app/build/
+app/.dart_tool/
+app/.idea/
+app/.metadata
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/*.iml
+app/android/.gradle/
+app/android/build/
+app/android/local.properties
+app/ios/build/
+app/ios/Pods/
+app/ios/.symlinks/
+app/ios/Flutter/Flutter.framework
+app/ios/Flutter/App.framework
+app/macos/build/
+app/linux/build/
+app/windows/build/
+app/web/build/
+
+# ─── OS ───────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
